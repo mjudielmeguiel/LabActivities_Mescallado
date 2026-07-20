@@ -24,6 +24,7 @@ Partial Class frmmenu
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container()
         Me.Panel1 = New System.Windows.Forms.Panel()
+        Me.Label11 = New System.Windows.Forms.Label()
         Me.MenuStrip1 = New System.Windows.Forms.MenuStrip()
         Me.PrelimsToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.RegistrationToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
@@ -42,7 +43,6 @@ Partial Class frmmenu
         Me.ststimer = New System.Windows.Forms.ToolStripStatusLabel()
         Me.Datetime = New System.Windows.Forms.Timer(Me.components)
         Me.FormDisplayPanel = New System.Windows.Forms.Panel()
-        Me.Label11 = New System.Windows.Forms.Label()
         Me.Panel1.SuspendLayout()
         Me.MenuStrip1.SuspendLayout()
         Me.stsmenu.SuspendLayout()
@@ -57,6 +57,17 @@ Partial Class frmmenu
         Me.Panel1.Name = "Panel1"
         Me.Panel1.Size = New System.Drawing.Size(1366, 44)
         Me.Panel1.TabIndex = 0
+        '
+        'Label11
+        '
+        Me.Label11.AutoSize = True
+        Me.Label11.Font = New System.Drawing.Font("Microsoft YaHei UI", 14.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label11.ForeColor = System.Drawing.SystemColors.Control
+        Me.Label11.Location = New System.Drawing.Point(12, 9)
+        Me.Label11.Name = "Label11"
+        Me.Label11.Size = New System.Drawing.Size(288, 26)
+        Me.Label11.TabIndex = 55
+        Me.Label11.Text = "College of Computer Studies"
         '
         'MenuStrip1
         '
@@ -178,17 +189,6 @@ Partial Class frmmenu
         Me.FormDisplayPanel.Name = "FormDisplayPanel"
         Me.FormDisplayPanel.Size = New System.Drawing.Size(1366, 662)
         Me.FormDisplayPanel.TabIndex = 146
-        '
-        'Label11
-        '
-        Me.Label11.AutoSize = True
-        Me.Label11.Font = New System.Drawing.Font("Microsoft YaHei UI", 14.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label11.ForeColor = System.Drawing.SystemColors.Control
-        Me.Label11.Location = New System.Drawing.Point(12, 9)
-        Me.Label11.Name = "Label11"
-        Me.Label11.Size = New System.Drawing.Size(288, 26)
-        Me.Label11.TabIndex = 55
-        Me.Label11.Text = "College of Computer Studies"
         '
         'frmmenu
         '

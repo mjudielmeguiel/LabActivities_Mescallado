@@ -73,10 +73,23 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DBconnect.vb" />
     <Compile Include="frmLogin.Designer.vb">
       <DependentUpon>frmLogin.vb</DependentUpon>
     </Compile>
     <Compile Include="frmLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Midterm Folder\Activity\LoginForm1.Designer.vb">
+      <DependentUpon>LoginForm1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Midterm Folder\Activity\LoginForm1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Midterm Folder\Activity\frmcreateAccount.Designer.vb">
+      <DependentUpon>frmcreateAccount.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Midterm Folder\Activity\frmcreateAccount.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Prelims Folder\frmage.Designer.vb">
@@ -141,6 +154,12 @@
   <ItemGroup>
     <EmbeddedResource Include="frmLogin.resx">
       <DependentUpon>frmLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Midterm Folder\Activity\LoginForm1.resx">
+      <DependentUpon>LoginForm1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Midterm Folder\Activity\frmcreateAccount.resx">
+      <DependentUpon>frmcreateAccount.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Prelims Folder\frmage.resx">
       <DependentUpon>frmage.vb</DependentUpon>
